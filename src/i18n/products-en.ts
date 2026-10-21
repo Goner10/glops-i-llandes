@@ -119,17 +119,17 @@ export const productCopyEn: Readonly<Record<string, ProductCopy>> = {
   },
   'coca-de-pastrami-de-cerdo-iberico': {
     name: 'Iberian pork pastrami coca',
-    imageAlt: null,
+    imageAlt: 'Coca de pastrami de cerdo ibérico con salsa de mostaza, pepinillo y láminas de parmesano',
     description: 'With mustard sauce, pickle and parmesan shavings.',
   },
   'coca-de-titaina-con-sardina': {
     name: 'Titaina coca with sardine',
-    imageAlt: null,
+    imageAlt: 'Coca de titaina con sardina con tomate y ajo',
     description: null,
   },
   'coca-de-escalivada-con-romescu': {
     name: 'Escalivada coca with romesco',
-    imageAlt: null,
+    imageAlt: 'Coca de escalivada con romescu con tomate y ajo',
     description: null,
   },
   'pata-de-pulpo-con-parmentier': {
