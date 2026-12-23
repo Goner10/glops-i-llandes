@@ -4,10 +4,8 @@ import { wineProducts } from './wines';
 /** Categorías de comida y cócteles: el campo `category` de cada MenuProduct. */
 export type ProductCategoryId =
   | 'aperitivos'
-  | 'tablas'
+  | 'tablas-pates'
   | 'compartir'
-  | 'pates'
-  | 'conservas'
   | 'extras'
   | 'postres'
   | 'cocteles';
@@ -47,10 +45,8 @@ export interface MenuProduct {
 
 export const menuCategories: readonly MenuCategory[] = [
   { id: 'aperitivos', label: 'Aperitivos' },
-  { id: 'tablas', label: 'Tablas' },
+  { id: 'tablas-pates', label: 'Tablas y patés' },
   { id: 'compartir', label: 'Para compartir' },
-  { id: 'pates', label: 'Patés' },
-  { id: 'conservas', label: 'Conservas' },
   { id: 'extras', label: 'Extras' },
   { id: 'postres', label: 'Postres' },
   { id: 'cocteles', label: 'Cócteles' },
@@ -123,10 +119,10 @@ export const menuProducts: readonly MenuProduct[] = [
     name: 'Tosta de Sardina Ahumada',
     category: 'aperitivos',
     price: 3.5,
-    image: null,
+    image: '/images/products/Tosta_sardina.png',
     imageAlt: null,
     allergens: ['gluten', 'pescado'],
-    description: null,
+    description: 'Con mousse de pimiento del piquillo.',
   },
   {
     id: 'mini-hojaldre-de-anchoa',
@@ -172,7 +168,7 @@ export const menuProducts: readonly MenuProduct[] = [
   {
     id: 'quesos-en-aove',
     name: 'Quesos EN AOVE',
-    category: 'tablas',
+    category: 'tablas-pates',
     price: 5.5,
     image: '/images/products/quesos-AOVE.png',
     imageAlt: 'Cuenco de barro con dados de queso en aceite, nueces y crackers',
@@ -182,7 +178,7 @@ export const menuProducts: readonly MenuProduct[] = [
   {
     id: 'chicharron-de-cadiz',
     name: 'Chicharrón de Cádiz',
-    category: 'tablas',
+    category: 'tablas-pates',
     price: 9.8,
     image: null,
     imageAlt: null,
@@ -192,7 +188,7 @@ export const menuProducts: readonly MenuProduct[] = [
   {
     id: 'jamon-do-teruel',
     name: 'Jamón D.O. Teruel 80 g',
-    category: 'tablas',
+    category: 'tablas-pates',
     price: 14,
     image: null,
     imageAlt: null,
@@ -202,7 +198,7 @@ export const menuProducts: readonly MenuProduct[] = [
   {
     id: 'surtido-100-bellota',
     name: 'Surtido 100% bellota',
-    category: 'tablas',
+    category: 'tablas-pates',
     price: 16,
     image: null,
     imageAlt: null,
@@ -212,7 +208,7 @@ export const menuProducts: readonly MenuProduct[] = [
   {
     id: 'cecina-de-leon-reserva',
     name: 'Cecina de León Reserva 80 g',
-    category: 'tablas',
+    category: 'tablas-pates',
     price: 19,
     image: null,
     imageAlt: null,
@@ -222,7 +218,7 @@ export const menuProducts: readonly MenuProduct[] = [
   {
     id: 'carpaccio-ventresca-atun-rojo',
     name: 'Carpaccio ventresca atún rojo 80 g',
-    category: 'tablas',
+    category: 'tablas-pates',
     price: 20.5,
     image: null,
     imageAlt: null,
@@ -265,7 +261,7 @@ export const menuProducts: readonly MenuProduct[] = [
     name: 'Ajoarriero',
     category: 'compartir',
     price: 8,
-    image: null,
+    image: '/images/products/Ajoarriero.png',
     imageAlt: null,
     allergens: ['gluten', 'pescado', 'huevos'],
     description: null,
@@ -344,7 +340,7 @@ export const menuProducts: readonly MenuProduct[] = [
   {
     id: 'pate-de-atun-a-la-mostaza-y-miel',
     name: 'Paté de Atún a la Mostaza y Miel',
-    category: 'pates',
+    category: 'tablas-pates',
     price: 8.5,
     image: null,
     imageAlt: null,
@@ -354,7 +350,7 @@ export const menuProducts: readonly MenuProduct[] = [
   {
     id: 'pate-de-salchichon',
     name: 'Paté de Salchichón',
-    category: 'pates',
+    category: 'tablas-pates',
     price: 7.5,
     image: null,
     imageAlt: null,
@@ -364,7 +360,7 @@ export const menuProducts: readonly MenuProduct[] = [
   {
     id: 'pate-de-bacalao-con-pasas',
     name: 'Paté de Bacalao con pasas y cebolla caramelizada',
-    category: 'pates',
+    category: 'tablas-pates',
     price: 9,
     image: null,
     imageAlt: null,
@@ -374,7 +370,7 @@ export const menuProducts: readonly MenuProduct[] = [
   {
     id: 'pate-de-pimiento-asado',
     name: 'Paté de Pimiento asado',
-    category: 'pates',
+    category: 'tablas-pates',
     price: 10.5,
     image: null,
     imageAlt: null,
@@ -385,7 +381,7 @@ export const menuProducts: readonly MenuProduct[] = [
   {
     id: 'chipirones-en-su-tinta',
     name: 'Chipirones en su Tinta',
-    category: 'conservas',
+    category: 'extras',
     price: 11.2,
     image: null,
     imageAlt: null,
@@ -395,7 +391,7 @@ export const menuProducts: readonly MenuProduct[] = [
   {
     id: 'sardinillas-trufadas',
     name: 'Sardinillas trufadas',
-    category: 'conservas',
+    category: 'extras',
     price: 10.8,
     image: null,
     imageAlt: null,
@@ -405,7 +401,7 @@ export const menuProducts: readonly MenuProduct[] = [
   {
     id: 'sardinillas-guisadas',
     name: 'Sardinillas Guisadas',
-    category: 'conservas',
+    category: 'extras',
     price: 9.1,
     image: null,
     imageAlt: null,
@@ -415,7 +411,7 @@ export const menuProducts: readonly MenuProduct[] = [
   {
     id: 'zamburinas-guisadas',
     name: 'Zamburiñas Guisadas',
-    category: 'conservas',
+    category: 'extras',
     price: 12.5,
     image: null,
     imageAlt: null,
@@ -425,7 +421,7 @@ export const menuProducts: readonly MenuProduct[] = [
   {
     id: 'caballa-canalla',
     name: 'Caballa Canalla',
-    category: 'conservas',
+    category: 'extras',
     price: 10.2,
     image: null,
     imageAlt: null,
@@ -435,7 +431,7 @@ export const menuProducts: readonly MenuProduct[] = [
   {
     id: 'caballa-a-la-provenzal',
     name: 'Caballa a la Provenzal',
-    category: 'conservas',
+    category: 'extras',
     price: 10.2,
     image: null,
     imageAlt: null,
@@ -445,7 +441,7 @@ export const menuProducts: readonly MenuProduct[] = [
   {
     id: 'ventresca-de-atun-al-curry',
     name: 'Ventresca de Atún al Curry',
-    category: 'conservas',
+    category: 'extras',
     price: 10.6,
     image: null,
     imageAlt: null,
@@ -455,7 +451,7 @@ export const menuProducts: readonly MenuProduct[] = [
   {
     id: 'ventresca-de-atun-al-pesto',
     name: 'Ventresca de Atún al Pesto',
-    category: 'conservas',
+    category: 'extras',
     price: 10.6,
     image: null,
     imageAlt: null,
@@ -465,7 +461,7 @@ export const menuProducts: readonly MenuProduct[] = [
   {
     id: 'anchoa-000-100-aove',
     name: 'Anchoa 000 100% AOVE',
-    category: 'conservas',
+    category: 'extras',
     price: 15,
     image: null,
     imageAlt: null,
@@ -475,7 +471,7 @@ export const menuProducts: readonly MenuProduct[] = [
   {
     id: 'anchoas-0-0',
     name: 'Anchoas 0,0',
-    category: 'conservas',
+    category: 'extras',
     price: 18.4,
     image: null,
     imageAlt: null,
@@ -567,10 +563,10 @@ export const menuProducts: readonly MenuProduct[] = [
   },
   {
     id: 'malandrasa',
-    name: 'MalandrAsa',
+    name: 'Malandresa',
     category: 'cocteles',
     price: 11,
-    image: null,
+    image: '/images/products/Malandresa.png',
     imageAlt: null,
     allergens: [],
     description: 'Bloody mery del cabanyal con titaina, un toque de mezcal y salsa secreta.',
@@ -591,7 +587,7 @@ export const menuProducts: readonly MenuProduct[] = [
     name: 'Bufat',
     category: 'cocteles',
     price: 13,
-    image: null,
+    image: '/images/products/Bufat.png',
     imageAlt: null,
     allergens: [],
     description: 'Mezcal joven, zumo de piña, lima, licor de chile chipotle y humo de maracuyá.',
@@ -612,7 +608,7 @@ export const menuProducts: readonly MenuProduct[] = [
     name: 'Apardalat',
     category: 'cocteles',
     price: 10,
-    image: null,
+    image: '/images/products/Apardalat.png',
     imageAlt: null,
     allergens: [],
     description: 'Tequila, licor de manzana, mango, sirope de jengibre y chile, ginger beer.',
@@ -683,7 +679,7 @@ export const menuProducts: readonly MenuProduct[] = [
     name: 'Moscow Mule',
     category: 'cocteles',
     price: 8,
-    image: null,
+    image: '/images/products/moscow_mule.png',
     imageAlt: null,
     allergens: [],
     description: 'Vodka, lima y ginger beer.',

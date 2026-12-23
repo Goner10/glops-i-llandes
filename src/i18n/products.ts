@@ -24,10 +24,8 @@ export interface LocalizedProduct extends MenuProduct {
 
 const categoryKeys = {
   aperitivos: 'catAperitivos',
-  tablas: 'catTablas',
+  'tablas-pates': 'catTablasPates',
   compartir: 'catCompartir',
-  pates: 'catPates',
-  conservas: 'catConservas',
   extras: 'catExtras',
   postres: 'catPostres',
   cocteles: 'catCocteles',

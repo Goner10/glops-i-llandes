@@ -35,7 +35,7 @@ export const productCopyEn: Readonly<Record<string, ProductCopy>> = {
   'tosta-de-sardina-ahumada': {
     name: 'Smoked sardine toast',
     imageAlt: null,
-    description: null,
+    description: 'With piquillo pepper mousse.',
   },
   'mini-hojaldre-de-anchoa': {
     name: 'Mini anchovy puff pastry',
